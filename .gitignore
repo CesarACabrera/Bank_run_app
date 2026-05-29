@@ -1,0 +1,12 @@
+# Ignorar los archivos de datos pesados
+data/
+*.xls
+*.xlsx
+*.parquet
+
+# Ignorar temporales de Python y entornos virtuales
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/
